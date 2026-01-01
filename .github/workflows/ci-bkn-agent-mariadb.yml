@@ -1,12 +1,8 @@
 name: ci-bkn-agent-mariadb
 
 on:
-  pull_request:
-    paths:
-      - 'infra/bkn-agent/**'
-      - 'migrations/bkn-agent/**'
-      - 'data-migrator/**'
-      - '.github/workflows/ci-bkn-agent-mariadb.yml'
+  push:
+    branches: ["hardci300-*"]
 
 permissions:
   contents: read
